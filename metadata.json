@@ -1,0 +1,6 @@
+{
+  "name": "পুরনো রিল — Purono Reel Studio",
+  "description": "Pro-grade vintage & modern creative video editor with real-time WebGL color grading, 20 GPU effects, multi-track timeline, beat-sync auto-editing, live filter camera, and HD export.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
